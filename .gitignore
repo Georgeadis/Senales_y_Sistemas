@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.vscode/
+/.DS_Store
+env/
+venv/
+*.egg-info/
+dist/
+build/
+/*.sqlite3
+/*.db
+*.png
+*.jpg
+*.jpeg
+*.pdf
+Thumbs.db
+/.pytest_cache/
